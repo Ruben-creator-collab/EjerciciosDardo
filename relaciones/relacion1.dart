@@ -34,10 +34,10 @@ void ejercicio1() {
   print('Hola mundo');
 
   int numero = 1;
-  String nombre = 'Ana'; // pon tu nombre
+  String nombre = 'Rubén';
 
   print(numero + 5); // operación con el int
-  print(nombre + ' García'); // operación con el String
+  print(nombre + ' Rivas'); // operación con el String
   print('Hola $nombre, tu número es $numero'); // interpolación
 
   // Esto es un comentario de una línea
@@ -156,7 +156,7 @@ void ejercicio6() {
       if (n2 == 0) {
         print('No se puede dividir entre 0');
       } else {
-        print(n1 ~/ n2); // división entera
+        print(n1 ~/ n2); // división entera 
       }
       break;
     case '%':
